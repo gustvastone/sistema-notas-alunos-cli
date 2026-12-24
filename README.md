@@ -1,58 +1,58 @@
-# Sistema de Notas de Alunos (CLI)
+# Sistema de Notas de Alunos — Python CLI
 
-Um sistema simples de terminal para cadastrar alunos e suas notas, calcular a média da turma e descobrir quem teve a maior e a menor nota, além de permitir remover alunos pelo ID.
+![Python](https://img.shields.io/badge/Python-7C3AED?style=flat-square&logo=python&logoColor=white)
+![Projeto de estudo](https://img.shields.io/badge/Status-Projeto%20de%20estudo-312E53?style=flat-square)
 
-Projeto criado para treinar:
+Sistema de terminal para cadastrar alunos, registrar notas e consultar informações da turma. Projeto educacional para praticar funções, coleções e validações em Python.
 
-- Listas e dicionários em Python
-- Funções separadas por responsabilidade
-- Laços (while e for)
-- Uso de max e min com key
-- Estrutura de menu usando dicionário de funções
-- Tratamento de erros e validação de entrada
-- Organização de um pequeno “sistema real” no terminal
+## Funcionalidades
 
----
+- Cadastro com ID automático e nome opcional.
+- Validação de notas entre 0 e 10, aceitando vírgula ou ponto decimal.
+- Cálculo de média e quantidade de alunos cadastrados.
+- Listagem dos alunos.
+- Consulta de maior e menor nota.
+- Remoção por ID.
 
-## 💻 Funcionalidades
+## Como executar
 
-O menu oferece as opções:
-
-1. *Cadastrar aluno*  
-   - Gera um id automático  
-   - Pede o nome (ou usa "Aluno X" se ficar em branco)  
-   - Pede a nota (aceita vírgula ou ponto)  
-   - Só aceita valores entre 0 e 10
-
-2. *Calcular média da turma*  
-   - Calcula a média das notas de todos os alunos cadastrados
-
-3. *Quantidade de alunos cadastrados*  
-   - Mostra apenas o total de alunos na lista
-
-4. *Mostrar todos os alunos registrados*  
-   - Lista todos os alunos no formato:  
-     ID: <id> - <nome> - nota <nota>
-
-5. *Mostrar aluno com maior nota*  
-   - Mostra o aluno com a maior nota, com nome, ID e nota formatada
-
-6. *Mostrar aluno com menor nota*  
-   - Mostra o aluno com a menor nota, com nome, ID e nota formatada
-
-7. *Remover aluno por ID*  
-   - Pede o ID do aluno  
-   - Valida se o ID é numérico  
-   - Procura na lista e remove o aluno, se existir
-
-8. *Sair*  
-   - Encerra o programa
-
----
-
-## ▶ Como executar
-
-No terminal, dentro da pasta do projeto:
+Requisitos: Python 3 e Git (caso prefira clonar o repositório). Não há dependências externas.
 
 ```bash
+git clone https://github.com/gustvastone/sistema-notas-alunos-cli.git
+cd sistema-notas-alunos-cli
 python sistema_notas.py
+```
+
+No Windows, também é possível usar `py sistema_notas.py`.
+
+## Menu
+
+```text
+[1] Cadastrar aluno
+[2] Calcular media
+[3] Quantidade de alunos cadastrados
+[4] Mostrar todos os alunos registrados
+[5] Mostrar aluno com maior nota
+[6] Mostrar aluno com menor nota
+[7] Remover aluno por ID
+[8] Sair
+```
+
+Para experimentar, cadastre dois alunos com notas 8 e 10. A opção 2 exibe a média 9,00 (formatada como `9.00` no terminal).
+
+## Conceitos praticados
+
+- Listas e dicionários.
+- Funções e responsabilidades separadas.
+- Laços, validação e exceções.
+- `sum`, `len`, `max` e `min` com `key`.
+- Menu com dicionário de funções.
+
+## Limitações e próximos passos
+
+Os registros ficam em memória e não são salvos ao sair. Possíveis melhorias: persistência dos dados, suporte a várias notas por aluno e testes automatizados.
+
+## Autor
+
+Gustavo Rodrigues — [GitHub](https://github.com/gustvastone) · [HMR Lab](https://www.instagram.com/gustavohmr.lab/)
